@@ -1,0 +1,1 @@
+This nodes reads FCS Files into a FCS Cell Column in a standard KNIME Table
