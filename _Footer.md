@@ -1,1 +1,1 @@
-[First Tutorial](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial) [Contents](https://github.com/AaronNHart/Inflor/wiki)
+[Home](https://github.com/AaronNHart/Inflor/wiki) [First Tutorial](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial) [Node Directory](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial) 
