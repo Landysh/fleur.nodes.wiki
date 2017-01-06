@@ -3,5 +3,5 @@ Inflor is an extension to KNIME, an open source platform for the construction an
 A full tutorial in KNIME is beyond the scope of this document but there is a strong community and ample learning materials available directly from the source.  See below for links. 
 
 ####External Resources
-[KNIME](https://www.knime.org/knime-analytics-platform)  
+[KNIME Homepage](https://www.knime.org)  
 [KNIME Youtube Channel](https://www.youtube.com/channel/UCRbKmV_XYB7C12SPBokLVHQ)
