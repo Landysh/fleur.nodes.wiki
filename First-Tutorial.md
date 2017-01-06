@@ -2,7 +2,7 @@
 
 ##Compensation 
 
-##Display Transformation
+##Transformation
 
 ##Gating
 
