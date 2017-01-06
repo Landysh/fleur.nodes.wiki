@@ -4,6 +4,6 @@
 ###Compensation Matrix Port
 ##Nodes
 ###Read FCS
-####[Read FCS Files](https://github.com/)
+####[Read FCS Files](https://github.com/AaronNHart/Inflor/wiki/Node:-Read-FCS-Files)
 
 
