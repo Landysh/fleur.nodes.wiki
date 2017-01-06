@@ -1,1 +1,1 @@
-|[Home](https://github.com/AaronNHart/Inflor/wiki) |[First Tutorial](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial)| [Node Directory](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial) |
+|[Home](https://github.com/AaronNHart/Inflor/wiki) |[First Tutorial](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial)| [Node Directory](https://github.com/AaronNHart/Inflor/wiki/First-Tutorial) |[What is KNIME?](https://github.com/AaronNHart/Inflor/wiki/What-is-KNIME%3F)|
