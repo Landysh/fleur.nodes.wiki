@@ -1,6 +1,8 @@
-Inflor is an extension to KNIME, an open source platform for the construction and execution of data processing workflows. KNIME uses nodes to construct graphs that map the flow of data from ingress (data sources) to egress (summaries and reports). Each node performs a single task in the workflow. In a typical workflow, a user might read some data using a CSV Reader node. Next they would clean up the data with row filter and column filter nodes.  After that summary statistics can be calculated and exported to a report, database or other endpoint. 
+Inflor is an extension to KNIME, an open source platform for the construction and execution of data processing workflows. KNIME uses nodes to construct graphs that map the flow of data from ingress (data sources) to egress (summaries and reports). Each node performs a single task in the workflow. In the example below, a user reads some data using a File Reader node. Next they filter the first 1000 rows using a Row Filter node. After that, summary statistics can be calculated using a Statistics node and finally the results are saved to the users hard drive using a CSV Writer. 
 
-A full tutorial in KNIME is beyond the scope of this document but there is a strong community and ample learning materials available directly from the source.  See below for links. 
+![simple KNIME workflow](https://raw.githubusercontent.com/AaronNHart/Inflor/master/wiki/very-simple-workflow.png)
+
+A full tutorial in KNIME is beyond the scope of this document but there is a strong community and ample learning materials available directly from the source.  See links below for further information.
 
 ####External Resources
 [KNIME Homepage](https://www.knime.org)  
