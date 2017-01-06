@@ -1,0 +1,3 @@
+The [KNIME Analytics Platform](https://www.knime.org/knime-analytics-platform) is an open source tool for the construction and execution of data processing workflows.  KNIME uses nodes to construct graphs that map the flow of data from ingress (data sources) to egress (summaries and reports). 
+
+Inflor is a set of data types and nodes that provides an entry point for scientists to bring flow cytometry data into the wider KNIME ecosystem of analytics. 
