@@ -1,1 +1,1 @@
-[Contents](http://www.google.com)
+[Contents](https://github.com/AaronNHart/Inflor/wiki)
