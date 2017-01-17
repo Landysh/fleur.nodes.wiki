@@ -1,8 +1,22 @@
-There are currently 3 fcs file readers that are included as part of Inflor. They function similarly and differ primarily in the type of output generated.  The most commonly used node is [Read FCS Files] ().  This node reads a set of files from a folder into an FCS Frame column in a new KNIME table.  This node would be used to read all of the files from an experiment for later compensation, transformation and analysis.  
+There are currently 3 fcs file readers that are included as part of Inflor. They function similarly and differ primarily in the type of output generated.  The most commonly used node is [Read FCS Files] ().  This node reads a set of files from a folder into an FCS Frame column in a new KNIME table.  This node would be used to read all of the files from an experiment for later compensation, transformation and analysis.  So let's give it a try!
 
-![Read FCS Files]()
+1. Search the node repository for the Read FCS Files node.
+2. Drag it into a new workflow.
 
-Opening the configuration dialog for this node you will find only one setting, which is to point the node at your data folder.  
-![The configuration dialog - easy!]()
+![Read FCS Files](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_files.png)
 
-After choosing a folder you can click ok. The traffic light for the node should turn yellow.  This means that the node is ready to run.  Right click > _Execute_ should get the node started and once the node has read all of the files, the traffic light will turn from yellow to green meaning the data has been read into the Inflor native data structures and is ready for the next steps.  Once the light is green, Right click > _FCS Table_
+3. Open the configuration dialog for this node with either Right Click > _Configure_ or by double clicking on the node.
+4. The only option is a folder chooser.  Point this at a folder containing FCS Files.
+5. click OK.
+  
+![The configuration dialog - easy!](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_files.png)
+
+The traffic light for the node should turn yellow.  This means that the node is ready to run.  
+
+6. Right click > _Execute_ to start the node's execution.  
+
+Once the node has read all of the files, the traffic light will turn from yellow to green meaning the data has been read into the Inflor native data structures and is ready for the next steps.  
+
+7. Right click > _FCS Table_ will open up a view of the read FCS files showing you a few important keyword values.  The Column Properties tab will show you the complete header information for all read files.
+
+![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_files.png)
