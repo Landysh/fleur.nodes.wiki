@@ -17,6 +17,6 @@ The traffic light for the node should turn yellow.  This means that the node is 
 
 Once the node has read all of the files, the traffic light will turn from yellow to green meaning the data has been read into the Inflor native data structures and is ready for the next steps.  
 
-* Right click > _FCS Table_ will open up a view of the read FCS files showing you a few important keyword values.  The Column Properties tab will show you the complete header information for all read files.
+* Right click > _FCS Table_ will open up a view of the read FCS files showing you a few important keyword values.  The _Properties_ tab will show you the complete header information for all read files.
 
 ![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_results.png)
