@@ -6,17 +6,25 @@ Compensation in Inflor is usually a 2 step process. First either choose an exist
 
 
 ##Matrix sources
-There are currently 3 ways to generate a compensation matrix in Inflor.  These are listed below.
+There are several ways to generate a compensation matrix in Inflor.  
 
-#### Import from the Header of an FCS File
-If data was properly compensated during acquisition and exported as in a FCSv3.0+ format, you can import that matrix from the header of your data file into Inflor rather than calculate the matrix a second time from controls.  This approach has the advantage that the matrix you use for analysis is identical to that used during acquisition thereby eliminating one potential source of error.  Additionally, importing a matrix is a simple operation so if you are looking to automate analysis this approach is the easiest to adapt into a reusable pipeline. 
+1. Import from the Header of an FCS File
+2. Import from a mtx created by FlowJo
+3. Calculate new matrix from controls
 
+In this tutorial we will use the 2nd option. 
 
+###Importing a matrix from FlowJo 
+* If you haven't done so already, download the data (including the matrix text file linked in the first part of this tutorial. 
+* Drag the node _Read Compensation (FlowJo mtx)_ from the Node Repository to you workflow. 
+* Configure the node to point at the file "compMatrix.txt"
+* Execute the node.  
 
-#### Import from a mtx created by FlowJo 
-In FlowJo's .jo workspace files it is possible export a compensation matrix. This is very handy for reproducing the results of an analysis if the compensation controls are no longer available.  Exporting a matrix file from FlowJo is beyond the scope of this tutorial, but conveniently one is available as a part of our tutorial data set.
+These operations will attempt to import a compensation matrix assuming it has been exported as a text file from FlowJo.  If the execution is succelfull, the traffic light will proceed to the green stat (far right) and the matrix is ready for subsequent use. 
 
-####Calculate new matrix from controls
-
-
-##Applying a matrix to new data. 
+##Applying a compensation matrix to some FCS Files. 
+* Drag the node **_Apply Compensation_** from the Node Repository to you workflow. 
+* Connect the out port of your **_Read Compensation_** node to the matching import of the **_Apply Compensation_** node.
+* Read in some data files as per the [previous section]()
+* Connect the out port of the **_Read FCS_** node to the remaining input port of the **_Apply Compensation_** node. 
+* Execute the **_Apply Compensation_** node.  
