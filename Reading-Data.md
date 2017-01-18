@@ -19,4 +19,4 @@ Once the node has read all of the files, the traffic light will turn from yellow
 
 * Right click > _FCS Table_ will open up a view of the read FCS files showing you a few important keyword values.  The _Properties_ tab will show you the complete header information for all read files.
 
-![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/First-Tutorial/read_fcs_results.png)
+![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Reading-Data/read_fcs_results.png)
