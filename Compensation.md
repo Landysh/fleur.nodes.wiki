@@ -14,7 +14,7 @@ There are several ways to generate a compensation matrix in Inflor.
 
 In this tutorial we will use the 2nd option. 
 
-###Importing a matrix from FlowJo 
+##Importing a matrix from FlowJo 
 * If you haven't done so already, download the data (including the matrix text file linked in the first part of this tutorial. 
 * Drag the node _Read Compensation (FlowJo mtx)_ from the Node Repository to you workflow. 
 * Configure the node to point at the file "compMatrix.txt"
