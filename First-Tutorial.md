@@ -6,4 +6,4 @@
 
 ##[Gating](https://github.com/AaronNHart/Inflor/wiki/Gating)
 
-##[Extracting Data]((https://github.com/AaronNHart/Inflor/wiki/Extracting-Data) )
+##[Extracting Data](https://github.com/AaronNHart/Inflor/wiki/Extracting-Data)
