@@ -1,5 +1,6 @@
 There are currently 3 fcs file readers that are included as part of Inflor. They function similarly and differ primarily in the type of output generated.  The most commonly used node is [Read FCS Files] (https://github.com/AaronNHart/Inflor/wiki/Node:-Read-FCS-Files).  This node reads a set of files from a folder into an FCS Frame column in a new KNIME table.  This node would be used to read all of the files from an experiment for later compensation, transformation and analysis.  So let's give it a try!
 
+* Download the data for this tutorial [here](https://github.com/AaronNHart/Inflor/tree/master/wiki/First-Tutorial/data)
 * Search the node repository for the Read FCS Files node.
 * Drag it into a new workflow.
 
