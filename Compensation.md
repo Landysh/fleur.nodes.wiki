@@ -1,6 +1,6 @@
 Compensation in Inflor is usually a 2 step process. First either choose an existing matrix or create one. Finally apply that matrix to a set of FCS Files.  Compensation Matricies in Inflor are stored in a dedicated KNIME Port Type denoted by a pink box.  This special port holds the names of the input and output dimensions as well as the individual spillover values.  Matrix source nodes will create a valid port on execution (right side of the node) while matrix consumer nodes will use a Compensation Matrix port as an input (left side of the node).
 
-![Compensation workflow snippet](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_dialog.png)
+![Compensation workflow snippet](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Compensation/compensation_overview.PNG)
 
 ##Matrix sources
 There are currently 3 ways to generate a compensation matrix in Inflor.  These are listed below.
