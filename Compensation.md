@@ -20,7 +20,7 @@ In this tutorial we will use the 2nd option.
 * Configure the node to point at the file "compMatrix.txt"
 * Execute the node.  
 
-These operations will attempt to import a compensation matrix assuming it has been exported as a text file from FlowJo.  If the execution is succelfull, the traffic light will proceed to the green stat (far right) and the matrix is ready for subsequent use. 
+These operations will import a compensation matrix from the file exported from FlowJo. When the execution is completed, the traffic light will proceed to the green stat (far right) and the matrix is ready for subsequent use. 
 
 ##Applying a compensation matrix to some FCS Files. 
 * Drag the node **_Apply Compensation_** from the Node Repository to you workflow. 
