@@ -3,13 +3,13 @@ There are currently 3 fcs file readers that are included as part of Inflor. They
 * Search the node repository for the Read FCS Files node.
 * Drag it into a new workflow.
 
-![Read FCS Files](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_files.png)
+![Read FCS Files](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Reading-Data/read_fcs_files.png)
 
 * Open the configuration dialog for this node with either Right Click > _Configure_ or by double clicking on the node.
 * The only option is a folder chooser.  Point this at a folder containing FCS Files.
 * click OK.
   
-![The configuration dialog - easy!](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_dialog.png)
+![The configuration dialog - easy!](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Reading-Data/read_fcs_dialog.png)
 
 The traffic light for the node should turn yellow.  This means that the node is ready to run.  
 
@@ -19,4 +19,4 @@ Once the node has read all of the files, the traffic light will turn from yellow
 
 * Right click > _FCS Table_ will open up a view of the read FCS files showing you a few important keyword values.  The _Properties_ tab will show you the complete header information for all read files.
 
-![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/read_fcs_results.png)
+![The result](https://github.com/AaronNHart/Inflor/blob/master/wiki/Reading-Data/First-Tutorial/read_fcs_results.png)
