@@ -4,6 +4,6 @@
 
 ##[Transformation](https://github.com/AaronNHart/Inflor/wiki/Transformation) 
 
-##[Gating]((https://github.com/AaronNHart/Inflor/wiki/Gating)
+##[Gating](https://github.com/AaronNHart/Inflor/wiki/Gating)
 
 ##[Extracting Data]((https://github.com/AaronNHart/Inflor/wiki/Extracting-Data) )
