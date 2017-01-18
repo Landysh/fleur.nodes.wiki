@@ -2,8 +2,8 @@
 
 ##[Compensation](https://github.com/AaronNHart/Inflor/wiki/Compensation) 
 
-##Transformation
+##[Transformation](https://github.com/AaronNHart/Inflor/wiki/Transformation) 
 
-##Gating
+##[Gating]((https://github.com/AaronNHart/Inflor/wiki/Gating)
 
-##Extracting Data
+##[Extracting Data]((https://github.com/AaronNHart/Inflor/wiki/Extracting-Data) )
