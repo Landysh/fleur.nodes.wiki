@@ -24,4 +24,6 @@ This node produces 2 output ports.  The first port contains your input data with
 
 The 2nd output port contains a summary of the resulting transformations including the numeric parameters for each transform as well as a summary plot that shows the file by file result of the optimization process. 
 
+![Transformation node output summary](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Transformation/transform_detail_plot.png)
+
 ![Transformation node output summary](https://github.com/AaronNHart/Inflor/blob/master/wiki/First-Tutorial/Transformation/transform_summary.png)
